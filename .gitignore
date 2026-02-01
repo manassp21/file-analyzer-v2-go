@@ -1,0 +1,7 @@
+# Go
+*.exe
+*.out
+*.test
+
+# VS code
+.vscode/
